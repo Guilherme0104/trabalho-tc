@@ -112,23 +112,34 @@ Há três opções de implementação:
 
 ```
 .
-├── README.md                      # Este arquivo (descrição e estrutura)
+├── README.md                     
 ├── .gitignore
 ├── docs/
-│   └── atividade.pdf              # Enunciado original da atividade
+│   └── atividade.pdf              
 ├── src/
-│   ├── maquina_turing/            # Opção 2: máquina de Turing quádrupla
-│       ├── main                   # Ponto de entrada (lê a fita inicial)
-│       ├── parser                 # Leitura das instruções (qi sj sk ql)
-│       └── maquina                # Execução passo a passo
+│   ├── maquina_turing/            
+│       ├── main                   
+│       ├── maquina                 
+│       └── parser                
 ├── exemplos/
 │   ├── maquina_turing/
-│       └── exemplo1.txt           # Conjunto de instruções de exemplo
+│       ├── soma.txt               
+│       ├── complemento.txt                 
+│       ├── esquerda_pos0.txt                 
+│       └── sucessor.txt               
 └── testes/                        # Testes das execuções de exemplo
 ```
 
-## Como executar
+# Execução dos Exemplos
 
+## Passo a Passo
+
+1. Abra o terminal na pasta raiz do projeto.
+2. Execute o programa utilizando a sintaxe abaixo:
+
+```bash
+python -m src.main <caminho/do/arquivo.txt> [entradas...]
+```
 
 
 ## Equipe
